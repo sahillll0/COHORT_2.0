@@ -1,0 +1,40 @@
+@font-face {
+    font-family: love;
+    src: url(./Jedar.otf);
+}
+
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height:100%;
+    width: 100%;
+    background-image:url(image.png);
+    background-size: cover;
+    background-position: top;
+    text-align: center;
+    margin-top: 1px;
+}
+
+h1{
+    font-family: love;
+    font-weight: 200;
+   padding-top: 30px;
+}
+
+button{
+    border: none;
+    background-color: black;
+    color: aliceblue;
+    margin-top: 10px;
+    padding: 10px 10px;
+    border-radius: 20px;
+}
